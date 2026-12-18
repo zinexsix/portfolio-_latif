@@ -145,6 +145,15 @@ export const projects: {
     image: "/projects/siakad-pnp.png",
     href: "https://github.com/zinexsix/Siakad-Pnp",
   },
+  {
+    title: "Florify (AweFlorist): Sistem Pemesanan dan Manajemen Pelanggan Toko Bunga",
+    description:
+      "Website toko bunga dengan katalog, pemesanan, dan permintaan buket custom yang langsung terhubung ke WhatsApp. Pemilik toko mengelola produk, pesanan, pembayaran, dan stok lewat panel admin.",
+    category: "E-Commerce",
+    tools: ["Laravel 13", "Inertia.js", "React 19", "TypeScript", "Tailwind CSS 4", "MySQL", "Pest"],
+    image: "/projects/florify.png",
+    href: "https://github.com/zinexsix/Aweflorist",
+  },
 ];
 
 export const certificateCategories: {
